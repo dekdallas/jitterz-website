@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+:root {
+  --color-espresso: #6B3A2A;
+  --color-caramel: #C8873A;
+  --color-cream: #F5E6D0;
+  --color-bg: #FFFDF9;
+  --color-text: #1A1008;
+  --color-muted: #7A6050;
+}
